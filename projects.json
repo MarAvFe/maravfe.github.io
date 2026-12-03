@@ -80,6 +80,15 @@
       "repo": "https://github.com/MarAvFe/garmin-bedtime-face"
     },
     {
+      "name": "Skimmer",
+      "line": "Swipe through a folder of pictures to keep or delete them. Nothing is deleted until you finish and confirm. Runs in Chrome or Edge, on desktop or Android.",
+      "theme": "tools",
+      "status": "shipped",
+      "year": 2026,
+      "repo": "https://github.com/MarAvFe/skimmer",
+      "link": "https://blog.marcelloavila.com/tools/skimmer/"
+    },
+    {
       "name": "slimstream",
       "line": "Keeps phone photos and videos from filling my Google storage: compress, move to Mega, delete originals only when it's provably safe.",
       "theme": "tools",
