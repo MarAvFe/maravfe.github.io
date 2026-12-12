@@ -31,6 +31,15 @@
       "sprite": "tapacaras"
     },
     {
+      "name": "TestigoCam",
+      "line": "An Android camera that always keeps the last few minutes. Tap CLIP and they're saved as one video while it keeps recording. Nothing leaves the phone. In Spanish and English.",
+      "theme": "security",
+      "status": "shipped",
+      "year": 2026,
+      "repo": "https://github.com/MarAvFe/testigo",
+      "link": "https://github.com/MarAvFe/testigo/releases/latest"
+    },
+    {
       "name": "Wheelborn",
       "line": "An offline life-sim about young elemental shapers. Make a character, explore the town and learn all five elements. In English and Spanish.",
       "theme": "play",
