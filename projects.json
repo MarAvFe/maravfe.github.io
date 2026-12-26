@@ -61,9 +61,10 @@
       "name": "rail-shooter",
       "line": "A calm, wordless flying game for a 4-year-old. You can't fail and you don't need to read.",
       "theme": "family",
-      "status": "building",
+      "status": "shipped",
       "year": 2026,
       "repo": "https://github.com/MarAvFe/rail-shooter",
+      "link": "https://marcelloavila.com/rail-shooter/",
       "featured": true
     },
     {
