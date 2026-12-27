@@ -85,6 +85,15 @@
       "link": "https://marcelloavila.com/curious-for-speed/"
     },
     {
+      "name": "perigee",
+      "line": "Turn-based artillery between planets, inspired by an old PC game called WarHeads. Every world bends your shot, and every hit takes a bite out of it.",
+      "theme": "play",
+      "status": "shipped",
+      "year": 2026,
+      "repo": "https://github.com/MarAvFe/perigee",
+      "link": "https://marcelloavila.com/perigee/"
+    },
+    {
       "name": "garmin-car-drive",
       "line": "Record car drives on a Garmin watch without messing up your training stats.",
       "theme": "road",
