@@ -77,11 +77,12 @@
     },
     {
       "name": "curious-for-speed",
-      "line": "An arcade city racing game.",
+      "line": "A wordless street-racing game for my kid. No crashes, no losing, and up to 4 players, each on their own phone if they like.",
       "theme": "road",
-      "status": "building",
+      "status": "shipped",
       "year": 2026,
-      "repo": "https://github.com/MarAvFe/curious-for-speed"
+      "repo": "https://github.com/MarAvFe/curious-for-speed",
+      "link": "https://marcelloavila.com/curious-for-speed/"
     },
     {
       "name": "garmin-car-drive",
